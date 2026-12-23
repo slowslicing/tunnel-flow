@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256"><defs><linearGradient id="panel" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#3D7FFF"/><stop offset="0.5" stop-color="#1845ED"/><stop offset="1" stop-color="#162ECB"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#99A8BE"/><stop offset="0.5" stop-color="#CDD7E8"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient><linearGradient id="lip" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#EEF3FB"/><stop offset="1" stop-color="#B3C1D8"/></linearGradient><linearGradient id="hole" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#080D1A"/><stop offset="0.5" stop-color="#151C2C"/><stop offset="1" stop-color="#3A4558"/></linearGradient><linearGradient id="cord" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#619CFF"/><stop offset="0.5" stop-color="#2666FF"/><stop offset="1" stop-color="#1435D3"/></linearGradient><linearGradient id="cap" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#74ACFF"/><stop offset="0.5" stop-color="#316FFF"/><stop offset="1" stop-color="#1741E7"/></linearGradient><filter id="lift" x="-60%" y="-60%" width="220%" height="250%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#010C27" flood-opacity="0.32"/></filter></defs>
+<rect x="0" y="0" width="256" height="256" rx="58" fill="url(#panel)"/>
+<circle cx="61" cy="128" r="37" fill="#142BB8"/>
+<circle cx="61" cy="128" r="32" fill="#779BFF"/>
+<circle cx="61" cy="128" r="23" fill="#101E8F"/>
+<circle cx="191" cy="74" r="37" fill="#142BB8"/>
+<circle cx="191" cy="74" r="32" fill="#779BFF"/>
+<circle cx="191" cy="74" r="23" fill="#101E8F"/>
+<circle cx="191" cy="182" r="37" fill="#142BB8"/>
+<circle cx="191" cy="182" r="32" fill="#779BFF"/>
+<circle cx="191" cy="182" r="23" fill="#101E8F"/>
+<g filter="url(#lift)"><path d="M61 128C132 128 117 74 191 74" fill="none" stroke="white" stroke-linecap="round" stroke-width="28"/>
+<circle cx="61" cy="128" r="25" fill="white"/>
+<circle cx="61" cy="128" r="12" fill="#214CEF"/>
+<circle cx="191" cy="74" r="25" fill="white"/>
+<circle cx="191" cy="74" r="12" fill="#003AA0"/>
+<circle cx="191" cy="74" r="10" fill="#90FFB5"/>
+</g></svg>

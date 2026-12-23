@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256"><defs><linearGradient id="plate" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#E9EFF8"/><stop offset="1" stop-color="#C6D1E3"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#93A1B5"/><stop offset="0.5" stop-color="#CAD5E5"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient><linearGradient id="lip" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#EEF3FB"/><stop offset="1" stop-color="#A6B4CC"/></linearGradient><linearGradient id="hole" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#080D1A"/><stop offset="0.5" stop-color="#151C2C"/><stop offset="1" stop-color="#3A4558"/></linearGradient><linearGradient id="c0" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#599FFF"/><stop offset="0.5" stop-color="#316BFF"/><stop offset="1" stop-color="#1037D6"/></linearGradient><linearGradient id="c1" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#2CDECE"/><stop offset="0.5" stop-color="#04BBA9"/><stop offset="1" stop-color="#008978"/></linearGradient><linearGradient id="c2" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#A58AFF"/><stop offset="0.5" stop-color="#825BFF"/><stop offset="1" stop-color="#5634C8"/></linearGradient><filter id="lift" x="-60%" y="-60%" width="220%" height="250%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="5" stdDeviation="3.8" flood-color="#010C27" flood-opacity="0.36"/></filter></defs>
+<rect x="0" y="0" width="256" height="256" rx="58" fill="#AAB7CA"/>
+<rect x="0" y="0" width="256" height="252" rx="58" fill="#FFFFFF"/>
+<rect x="1" y="2" width="254" height="249" rx="57" fill="url(#plate)"/>
+<circle cx="194" cy="56" r="31" fill="url(#rim)"/>
+<circle cx="194" cy="56" r="27.28" fill="url(#lip)"/>
+<circle cx="194" cy="56" r="22.63" fill="url(#hole)"/>
+<circle cx="194" cy="57" r="14.879999999999999" fill="#080E1F"/>
+<circle cx="194" cy="128" r="31" fill="url(#rim)"/>
+<circle cx="194" cy="128" r="27.28" fill="url(#lip)"/>
+<circle cx="194" cy="128" r="22.63" fill="url(#hole)"/>
+<circle cx="194" cy="129" r="14.879999999999999" fill="#080E1F"/>
+<circle cx="194" cy="200" r="31" fill="url(#rim)"/>
+<circle cx="194" cy="200" r="27.28" fill="url(#lip)"/>
+<circle cx="194" cy="200" r="22.63" fill="url(#hole)"/>
+<circle cx="194" cy="201" r="14.879999999999999" fill="#080E1F"/>
+<circle cx="61" cy="56" r="31" fill="url(#rim)"/>
+<circle cx="61" cy="56" r="27.28" fill="url(#lip)"/>
+<circle cx="61" cy="56" r="22.63" fill="url(#hole)"/>
+<circle cx="61" cy="57" r="14.879999999999999" fill="#080E1F"/>
+<circle cx="61" cy="128" r="31" fill="url(#rim)"/>
+<circle cx="61" cy="128" r="27.28" fill="url(#lip)"/>
+<circle cx="61" cy="128" r="22.63" fill="url(#hole)"/>
+<circle cx="61" cy="129" r="14.879999999999999" fill="#080E1F"/>
+<circle cx="61" cy="200" r="31" fill="url(#rim)"/>
+<circle cx="61" cy="200" r="27.28" fill="url(#lip)"/>
+<circle cx="61" cy="200" r="22.63" fill="url(#hole)"/>
+<circle cx="61" cy="201" r="14.879999999999999" fill="#080E1F"/>
+<g filter="url(#lift)"><path d="M61 56 C134 56 121 56 194 56" fill="none" stroke="#4626AF" stroke-linecap="round" stroke-width="20"/>
+<g transform="translate(0 -2)"><path d="M61 56 C134 56 121 56 194 56" fill="none" stroke="#8766FF" stroke-linecap="round" stroke-width="18"/>
+</g><g transform="translate(0 -5)" opacity=".23"><path d="M61 56 C134 56 121 56 194 56" fill="none" stroke="white" stroke-linecap="round" stroke-width="4"/>
+</g><circle cx="61" cy="57" r="17.669999999999998" fill="#4626AF"/>
+<circle cx="61" cy="55" r="17.669999999999998" fill="url(#c2)"/>
+<circle cx="61" cy="55" r="9.895199999999999" fill="#4626AF"/>
+<circle cx="61" cy="55" r="7.244699999999999" fill="#E6D9FF"/>
+<circle cx="194" cy="57" r="17.669999999999998" fill="#4626AF"/>
+<circle cx="194" cy="55" r="17.669999999999998" fill="url(#c2)"/>
+<circle cx="194" cy="55" r="9.895199999999999" fill="#4626AF"/>
+<circle cx="194" cy="55" r="7.244699999999999" fill="#70FFB9"/>
+</g><g filter="url(#lift)"><path d="M61 128 C134 128 121 200 194 200" fill="none" stroke="#006C72" stroke-linecap="round" stroke-width="20"/>
+<g transform="translate(0 -2)"><path d="M61 128 C134 128 121 200 194 200" fill="none" stroke="url(#c1)" stroke-linecap="round" stroke-width="18"/>
+</g><g transform="translate(0 -5)" opacity=".23"><path d="M61 128 C134 128 121 200 194 200" fill="none" stroke="white" stroke-linecap="round" stroke-width="4"/>
+</g><circle cx="61" cy="129" r="17.669999999999998" fill="#006C72"/>
+<circle cx="61" cy="127" r="17.669999999999998" fill="url(#c1)"/>
+<circle cx="61" cy="127" r="9.895199999999999" fill="#006C72"/>
+<circle cx="61" cy="127" r="7.244699999999999" fill="#CDFFF5"/>
+<circle cx="194" cy="201" r="17.669999999999998" fill="#006C72"/>
+<circle cx="194" cy="199" r="17.669999999999998" fill="url(#c1)"/>
+<circle cx="194" cy="199" r="9.895199999999999" fill="#006C72"/>
+<circle cx="194" cy="199" r="7.244699999999999" fill="#70FFB9"/>
+</g><g filter="url(#lift)"><path d="M61 200 C134 200 121 128 194 128" fill="none" stroke="#1033B6" stroke-linecap="round" stroke-width="20"/>
+<g transform="translate(0 -2)"><path d="M61 200 C134 200 121 128 194 128" fill="none" stroke="url(#c0)" stroke-linecap="round" stroke-width="18"/>
+</g><g transform="translate(0 -5)" opacity=".23"><path d="M61 200 C134 200 121 128 194 128" fill="none" stroke="white" stroke-linecap="round" stroke-width="4"/>
+</g><circle cx="61" cy="201" r="17.669999999999998" fill="#1033B6"/>
+<circle cx="61" cy="199" r="17.669999999999998" fill="url(#c0)"/>
+<circle cx="61" cy="199" r="9.895199999999999" fill="#1033B6"/>
+<circle cx="61" cy="199" r="7.244699999999999" fill="#BDE6FF"/>
+<circle cx="194" cy="129" r="17.669999999999998" fill="#1033B6"/>
+<circle cx="194" cy="127" r="17.669999999999998" fill="url(#c0)"/>
+<circle cx="194" cy="127" r="9.895199999999999" fill="#1033B6"/>
+<circle cx="194" cy="127" r="7.244699999999999" fill="#70FFB9"/>
+</g></svg>

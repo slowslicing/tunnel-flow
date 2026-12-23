@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256"><defs><linearGradient id="night" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#17284F"/><stop offset="0.5" stop-color="#0B1633"/><stop offset="1" stop-color="#060D22"/></linearGradient><linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="105" y1="0" x2="205" y2="0"><stop offset="0" stop-color="#326AFF"/><stop offset="0.5" stop-color="#56F6ED"/><stop offset="1" stop-color="#53F4C6"/></linearGradient><linearGradient id="shield" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#97FFF1"/><stop offset="0.5" stop-color="#3BDDDC"/><stop offset="1" stop-color="#368BFF"/></linearGradient></defs>
+<rect x="0" y="0" width="256" height="256" rx="58" fill="url(#night)"/>
+<path d="M92 128 C145 128 135 55 188 55 H206" fill="none" stroke="url(#flow)" stroke-linecap="round" stroke-linejoin="round" stroke-width="13" />
+<path d="M92 128 C145 128 135 55 188 55 H206" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" stroke-dasharray="0  82 11 200" stroke-dashoffset="0"/>
+<circle cx="206" cy="55" r="20" fill="#56F5CE"/>
+<circle cx="206" cy="55" r="9" fill="#0B1934"/>
+<path d="M92 128 H206" fill="none" stroke="url(#flow)" stroke-linecap="round" stroke-linejoin="round" stroke-width="13" />
+<path d="M92 128 H206" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" stroke-dasharray="0  66 11 200" stroke-dashoffset="0"/>
+<circle cx="206" cy="128" r="20" fill="#56F5CE"/>
+<circle cx="206" cy="128" r="9" fill="#0B1934"/>
+<path d="M92 128 C145 128 135 201 188 201 H206" fill="none" stroke="url(#flow)" stroke-linecap="round" stroke-linejoin="round" stroke-width="13" />
+<path d="M92 128 C145 128 135 201 188 201 H206" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" stroke-dasharray="0  69 11 200" stroke-dashoffset="0"/>
+<circle cx="206" cy="201" r="20" fill="#56F5CE"/>
+<circle cx="206" cy="201" r="9" fill="#0B1934"/>
+<path d="M74 65 C88 75 105 81 124 84 V121 Q124 166 74 193 Q24 166 24 121 V84 C43 81 60 75 74 65Z" fill="none" stroke="#0C1935" stroke-linecap="round" stroke-linejoin="round" stroke-width="9" />
+<path d="M74 65 C88 75 105 81 124 84 V121 Q124 166 74 193 Q24 166 24 121 V84 C43 81 60 75 74 65Z" fill="url(#shield)"/>
+<circle cx="74" cy="117" r="17" fill="#0D2147"/>
+<path d="M67 121H81L86 151H62Z" fill="#0D2147"/>
+</svg>

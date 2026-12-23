@@ -1,0 +1,71 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Claude Code
+.claude/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# --- Tauri v2 + Svelte (v2 rewrite) ---
+# Node / frontend
+node_modules/
+/dist/
+/dist-web/
+.vite/
+vite.config.ts.timestamp-*
+vite.config.js.timestamp-*
+
+# Rust / Tauri build output
+/src-tauri/target/
+/src-tauri/gen/
+
+# Secrets & updater signing keys (org policy: never commit)
+.env
+.env.*
+!.env.example
+# Tauri updater minisign private key (the PUBLIC key stays in tauri.conf.json).
+# Generated as a .key file by `tauri signer generate`; keep it out of git.
+*.key
+tunnel_flow_secrets.json
+docs/plans/
